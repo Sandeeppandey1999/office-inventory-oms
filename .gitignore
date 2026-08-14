@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+
+# Stray H2 DB data (created when the backend is run with a different working directory)
+/data/
+
+# Editors
+.vscode/
+.idea/
+*.iml
+
+# GitHub Copilot App Modernization extension artifacts
+.github/modernize/
